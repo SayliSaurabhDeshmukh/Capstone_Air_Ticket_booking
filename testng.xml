@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+   <test name="GoIbiboHomeTest">
+        <parameter name="appURL" value="https://www.goibibo.com/" />
+        
+        <!-- Adults -->
+        <parameter name="adult1FirstName" value="Rasika" />
+        <parameter name="adult1LastName" value="Shah" />
+        <parameter name="adult1Gender" value="FEMALE" />
+        <parameter name="adult1FFAirline" value="IndiGo" />
+        <parameter name="adult1FFNo" value="IND123456" />
+        
+         <!-- Children -->
+      
+        <parameter name="child1FirstName" value="Aarav" />
+        <parameter name="child1LastName" value="Shah" />
+        <parameter name="child1Gender" value="MALE" />
+
+        <classes>
+       <class name="com.testcases.LunchTest" />
+        </classes>
+    </test>
+</suite> <!-- Suite -->
